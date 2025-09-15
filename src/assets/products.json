@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "name": "Farmers Pizza",
+        "amt": 299,
+        "shop": "Pizza Hut",
+        "foodType": "Pizza",
+        "image": "/public/pic/pizza.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 2,
+        "name": "Burger",
+        "amt": 159,
+        "shop": "Burger King",
+        "foodType": "Burger",
+        "image": "/public/pic/burger.jpg",
+        "latest": "Now Available"
+    },
+    {
+        "id": 3,
+        "name": "Sushi",
+        "amt": 199,
+        "shop": "Sushi Place",
+        "foodType": "Sushi",
+        "image": "/public/pic/sushi.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 4,    
+        "name": "Pasta",
+        "amt": 159,
+        "shop": "Italian Bistro",
+        "foodType": "Pasta",
+        "image": "/public/pic/pasta.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 5,
+        "name": "Salad",
+        "amt": 89,
+        "shop": "Healthy Greens",
+        "foodType": "Salad",
+        "image": "/public/pic/salad.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 6,
+        "name": "Ice Cream",
+        "amt": 29,
+        "shop": "Dessert Shop",
+        "foodType": "Ice Cream",
+        "image": "/public/pic/ice.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 7,
+        "name": "Tacos",
+        "amt": 199,
+        "shop": "Mexican Grill",
+        "foodType": "Tacos",
+        "image": "/public/pic/tacos.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 8,
+        "name": "Chicken Biriyani",
+        "amt": 250,
+        "shop": "Indian Cuisine",
+        "foodType": "Biriyani",
+        "image": "/public/pic/Chickenbiryani.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 9,
+        "name": "Sandwich",
+        "amt": 89,
+        "shop": "Sandwich Shop",
+        "foodType": "Sandwich",
+        "image": "/public/pic/sandwich.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 10,
+        "name": "Soup",
+        "amt": 99,
+        "shop": "Soup Kitchen",
+        "foodType": "Soup",
+        "image": "/public/pic/soup.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 11,
+        "name": "Fries",
+        "amt": 159,
+        "shop": "Fast Food Joint",
+        "foodType": "Fries",
+        "image": "/public/pic/fries.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 12,
+        "name": "Coffee",
+        "amt": 20,
+        "shop": "Coffee Shop",
+        "foodType": "Beverage",
+        "image": "/public/pic/coff.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 13,
+        "name": "Tea",
+        "amt": 15,
+        "shop": "Tea House",
+        "foodType": "Beverage",
+        "image": "/public/pic/tea.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 14,
+        "name": "fresh-juice",
+        "amt": 80,
+        "shop": "Juice Bar",
+        "foodType": "Beverage",
+        "image": "/public/pic/fresh-juice.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 15,
+        "name": "Smoothie",
+        "amt": 79,
+        "shop": "Smoothie Bar",
+        "foodType": "Beverage",
+        "image": "/public/pic/smoothie.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 16,
+        "name": "Tandoori",
+        "amt": 400,
+        "shop": "Indian Cuisine",
+        "foodType": "Tandoori",
+        "image": "/public/pic/tandoori.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 17,
+        "name": "Pie",
+        "amt": 169,
+        "shop": "Bakery",
+        "foodType": "Dessert",
+        "image": "/public/pic/pie.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 18,
+        "name": "Donut",
+        "amt": 100,
+        "shop": "Bakery",
+        "foodType": "Dessert",
+        "image": "/public/pic/donut.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 19,
+        "name": "chickenCurry",
+        "amt": 120,
+        "shop": "Bakery",
+        "foodType": "Dessert",
+        "image": "/public/pic/chickenCurry.png",
+        "latest": "Now Available"
+    },
+    {
+        "id": 20,
+        "name": "Croissant",
+        "amt": 150,
+        "shop": "Bakery",
+        "foodType": "Dessert",
+        "image": "/public/pic/croissant.png",
+        "latest": "Now Available"
+    }
+]
