@@ -5,7 +5,7 @@
         "amt": 299,
         "shop": "Pizza Hut",
         "foodType": "Pizza",
-        "image": "/public/pic/pizza.png",
+        "image": "/pic/pizza.png",
         "latest": "Now Available"
     },
     {
@@ -14,7 +14,7 @@
         "amt": 159,
         "shop": "Burger King",
         "foodType": "Burger",
-        "image": "/public/pic/burger.jpg",
+        "image": "/pic/burger.jpg",
         "latest": "Now Available"
     },
     {
@@ -23,7 +23,7 @@
         "amt": 199,
         "shop": "Sushi Place",
         "foodType": "Sushi",
-        "image": "/public/pic/sushi.png",
+        "image": "/pic/sushi.png",
         "latest": "Now Available"
     },
     {
@@ -32,7 +32,7 @@
         "amt": 159,
         "shop": "Italian Bistro",
         "foodType": "Pasta",
-        "image": "/public/pic/pasta.png",
+        "image": "/pic/pasta.png",
         "latest": "Now Available"
     },
     {
@@ -41,7 +41,7 @@
         "amt": 89,
         "shop": "Healthy Greens",
         "foodType": "Salad",
-        "image": "/public/pic/salad.png",
+        "image": "/pic/salad.png",
         "latest": "Now Available"
     },
     {
@@ -50,7 +50,7 @@
         "amt": 29,
         "shop": "Dessert Shop",
         "foodType": "Ice Cream",
-        "image": "/public/pic/ice.png",
+        "image": "/pic/ice.png",
         "latest": "Now Available"
     },
     {
@@ -59,7 +59,7 @@
         "amt": 199,
         "shop": "Mexican Grill",
         "foodType": "Tacos",
-        "image": "/public/pic/tacos.png",
+        "image": "/pic/tacos.png",
         "latest": "Now Available"
     },
     {
@@ -68,7 +68,7 @@
         "amt": 250,
         "shop": "Indian Cuisine",
         "foodType": "Biriyani",
-        "image": "/public/pic/Chickenbiryani.png",
+        "image": "/pic/Chickenbiryani.png",
         "latest": "Now Available"
     },
     {
@@ -77,7 +77,7 @@
         "amt": 89,
         "shop": "Sandwich Shop",
         "foodType": "Sandwich",
-        "image": "/public/pic/sandwich.png",
+        "image": "/pic/sandwich.png",
         "latest": "Now Available"
     },
     {
@@ -86,7 +86,7 @@
         "amt": 99,
         "shop": "Soup Kitchen",
         "foodType": "Soup",
-        "image": "/public/pic/soup.png",
+        "image": "/pic/soup.png",
         "latest": "Now Available"
     },
     {
@@ -95,7 +95,7 @@
         "amt": 159,
         "shop": "Fast Food Joint",
         "foodType": "Fries",
-        "image": "/public/pic/fries.png",
+        "image": "/pic/fries.png",
         "latest": "Now Available"
     },
     {
@@ -104,7 +104,7 @@
         "amt": 20,
         "shop": "Coffee Shop",
         "foodType": "Beverage",
-        "image": "/public/pic/coff.png",
+        "image": "/pic/coff.png",
         "latest": "Now Available"
     },
     {
@@ -113,7 +113,7 @@
         "amt": 15,
         "shop": "Tea House",
         "foodType": "Beverage",
-        "image": "/public/pic/tea.png",
+        "image": "./pic/Tea.png",
         "latest": "Now Available"
     },
     {
@@ -122,7 +122,7 @@
         "amt": 80,
         "shop": "Juice Bar",
         "foodType": "Beverage",
-        "image": "/public/pic/fresh-juice.png",
+        "image": "/pic/fresh-juice.png",
         "latest": "Now Available"
     },
     {
@@ -131,7 +131,7 @@
         "amt": 79,
         "shop": "Smoothie Bar",
         "foodType": "Beverage",
-        "image": "/public/pic/smoothie.png",
+        "image": "/pic/smoothie.png",
         "latest": "Now Available"
     },
     {
@@ -140,7 +140,7 @@
         "amt": 400,
         "shop": "Indian Cuisine",
         "foodType": "Tandoori",
-        "image": "/public/pic/tandoori.png",
+        "image": "/pic/Tandoori.png",
         "latest": "Now Available"
     },
     {
@@ -149,7 +149,7 @@
         "amt": 169,
         "shop": "Bakery",
         "foodType": "Dessert",
-        "image": "/public/pic/pie.png",
+        "image": "/pic/pie.png",
         "latest": "Now Available"
     },
     {
@@ -158,7 +158,7 @@
         "amt": 100,
         "shop": "Bakery",
         "foodType": "Dessert",
-        "image": "/public/pic/donut.png",
+        "image": "/pic/donut.png",
         "latest": "Now Available"
     },
     {
@@ -167,7 +167,7 @@
         "amt": 120,
         "shop": "Bakery",
         "foodType": "Dessert",
-        "image": "/public/pic/chickenCurry.png",
+        "image": "/pic/chickenCurry.png",
         "latest": "Now Available"
     },
     {
@@ -176,7 +176,7 @@
         "amt": 150,
         "shop": "Bakery",
         "foodType": "Dessert",
-        "image": "/public/pic/croissant.png",
+        "image": "/pic/Croissant.png",
         "latest": "Now Available"
     }
 ]
